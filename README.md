@@ -11,6 +11,9 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![No Backend](https://img.shields.io/badge/backend-none-brightgreen)
 
+[🌐 Open the App](https://handlevault-official.github.io/crisp-career-gate/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
+
+
 </div>
 
 ---
