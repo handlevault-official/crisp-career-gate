@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./crisp-career-gate.png" alt="Locked envelope with a job offer letter, a briefcase and an onboarding checklist" width="700" />
+<img src="./assets/crisp-career-gate.png" alt="Locked envelope with a job offer letter, a briefcase and an onboarding checklist" width="700" />
 
 # 💼 Crisp Career Gate
 
